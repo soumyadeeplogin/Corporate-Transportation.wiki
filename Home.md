@@ -1,6 +1,6 @@
 Welcome to the **Corporate-Transportation** wiki!
 
-It's really tough to manage the corporate transportation provide the employer to the employees. Hence to manage this, we I developing this app. So what this does?
+It's really tough to manage the corporate transportation provide the employer to the employees. Hence to manage this, we are developing this app. So what this does?
 
 To start with will do the following simple activity
 
